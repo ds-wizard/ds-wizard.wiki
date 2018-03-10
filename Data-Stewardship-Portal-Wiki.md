@@ -1,1 +1,1 @@
-![Elixir CZ Logo](dsp-common/wiki-resources/elixir-cz-logo.png)
+![Elixir CZ Logo](https://raw.githubusercontent.com/DataStewardshipPortal/dsp-common/master/wiki-resources/elixir-cz-logo.png)
