@@ -1,0 +1,1 @@
+![Elixir CZ Logo](dsp-common/wiki-resources/elixir-cz-logo.png)
