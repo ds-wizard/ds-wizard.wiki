@@ -4,22 +4,11 @@ Welcome to Editing Data Stewardship Portal project!
 
 ***
 
-**Let's dig the gold mine!**
-
-Bioinformatics produces a lot of data that is very valuable and that's our gold mine.
-
-In our working group, we realize this value of data. We set ourselves the following goals, by which we want to **help BioMed researchers mine their gold**:
-
-- Collect and provide the information about bioinformatics data produced.
-- Help the data producers to take care about their data: Data Stewardship.
-- Help the data producers share their data with others.
-- Connect and help interested parties to use the available data sources.
-- Sharing the data sources contents poses challenges regarding technical solutions, organisational set up, security and legal issues. The ultimate goal is making the data F.A.I.R., i.e. Findable, Accessible, Interoperable, Re-usable while maintaining all the necessary constraints.
+Data Stewardship Wizard is a joint [ELIXIR CZ](https://www.elixir-czech.cz/) and [ELIXIR NL](https://www.elixir-europe.org/about-us/who-we-are/nodes/netherlands) project bringing a simple but powerful solution for researchers to help them understand what is needed for good, [FAIR](https://www.force11.org/group/fairgroup/fairprinciples)-oriented Data Stewardship, to find ELIXIR experts to help out, and to build their own Data Management Plans. The DS Wizard can also function as a check list for data management professionals, like the checklists used by pilots before each flight.
 
 ***
 
-
-## List of our applications:
+## Current Project Structure
 
 - [DS Wizard](https://github.com/DataStewardshipPortal/ds-wizard)
 - DSP Portal
