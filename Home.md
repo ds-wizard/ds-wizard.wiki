@@ -15,3 +15,10 @@ You may find more details in the [leaflet](https://github.com/DataStewardshipPor
 - Portal for the DS Wizard (being prepared)
     - [Client part](https://github.com/DataStewardshipPortal/dsp-client)
     - [Server part](https://github.com/DataStewardshipPortal/dsp-server)
+
+## Roles
+- Trainee
+- Researcher
+- Data Steward
+- Admin
+- DSP Evaluator
