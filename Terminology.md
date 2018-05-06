@@ -1,0 +1,7 @@
+- **(DS) Wizard** = our portal solution for Data Stewardship Planning
+- **Knowledge Model (KM)** = collection of Data Stewardship knowledge (generic, domain, subdomain, ...), can be based on some parent KM (~localization)
+- **Editor** = tool to edit the knowledge model -> create knowledge units = event (add, edit, delete)
+- **Migration** = upgrade KM with newer version of parent KM
+- **(KM) Package** = published version of KM (list of knowledge units) that can be used in the Questionnaire, it can be exported/imported and further extended
+- **Questionnaire** = interactive browsing and completing the questions of selected KM package
+- **(DM/DS) Plan** = results of filling-up the Questionnaire for specific package (name & version) - raw data and generated report (template defined in KM)
