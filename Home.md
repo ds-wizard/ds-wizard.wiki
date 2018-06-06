@@ -4,7 +4,8 @@
 
 Data Stewardship Wizard is a joint [ELIXIR CZ](https://www.elixir-czech.cz/) and [ELIXIR NL](https://www.elixir-europe.org/about-us/who-we-are/nodes/netherlands) project bringing a simple but powerful solution for researchers to help them understand what is needed for good, [FAIR](https://www.force11.org/group/fairgroup/fairprinciples)-oriented Data Stewardship, to find ELIXIR experts to help out, and to build their own Data Management Plans. The DS Wizard can also function as a check list for data management professionals, like the checklists used by pilots before each flight.
 
-You may find more details in the [leaflet](https://github.com/DataStewardshipPortal/dsp-common/raw/master/wiki-resources/DSP_leaflet_10-2017.pdf).
+* [ELIXIR All Hands 2018 Poster](https://github.com/DataStewardshipWizard/dsw-common/raw/master/wiki-resources/DSW_AllHands18_Poster_v4.pdf)
+* [Flash Talk](https://github.com/DataStewardshipWizard/dsw-common/raw/master/wiki-resources/DSW_AllHands18_FlashTalk.pdf)
 
 ***
 
