@@ -6,6 +6,7 @@ Data Stewardship Wizard is a joint [ELIXIR CZ](https://www.elixir-czech.cz/) an
 
 * [ELIXIR All Hands 2018 Poster](https://github.com/DataStewardshipWizard/dsw-common/raw/master/wiki-resources/DSW_AllHands18_Poster_v4.pdf)
 * [Flash Talk](https://github.com/DataStewardshipWizard/dsw-common/raw/master/wiki-resources/DSW_AllHands18_FlashTalk.pdf)
+* [Leaflet](https://github.com/DataStewardshipWizard/dsw-leaflet/raw/master/dsw_rollfold.pdf)
 
 ***
 
