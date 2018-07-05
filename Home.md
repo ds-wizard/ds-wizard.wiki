@@ -18,6 +18,10 @@ Data Stewardship Wizard is a joint [ELIXIR CZ](https://www.elixir-czech.cz/) an
     - [Client part](https://github.com/DataStewardshipPortal/dsp-client)
     - [Server part](https://github.com/DataStewardshipPortal/dsp-server)
 
+## Project Documentation
+
+Can be found at (https://docs.dsw.fairdata.solutions/)
+
 ## Roles
 - Trainee
 - Researcher
