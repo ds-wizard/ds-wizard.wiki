@@ -20,7 +20,7 @@ Data Stewardship Wizard is a joint [ELIXIR CZ](https://www.elixir-czech.cz/) an
 
 ## Project Documentation
 
-Can be found at (https://docs.dsw.fairdata.solutions/)
+Can be found at https://docs.dsw.fairdata.solutions
 
 ## Roles
 - Trainee
