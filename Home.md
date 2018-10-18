@@ -14,9 +14,10 @@ Data Stewardship Wizard is a joint [ELIXIR CZ](https://www.elixir-czech.cz/) an
 
 - [DS Wizard](https://github.com/DataStewardshipPortal/ds-wizard)
 - [Knowledge Model](https://github.com/DataStewardshipPortal/ds-km)
-- Portal for the DS Wizard (being prepared)
-    - [Client part](https://github.com/DataStewardshipPortal/dsp-client)
-    - [Server part](https://github.com/DataStewardshipPortal/dsp-server)
+- Portal for the DS Wizard
+    - [Client part](https://github.com/DataStewardshipPortal/dsw-client)
+    - [Server part](https://github.com/DataStewardshipPortal/dsw-server)
+- [And other repositories](https://github.com/DataStewardshipPortal)
 
 ## Project Documentation
 
